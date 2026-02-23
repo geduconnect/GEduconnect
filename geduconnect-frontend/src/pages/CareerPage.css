@@ -1,0 +1,159 @@
+.career-page {
+
+  /* padding: 20px; */
+}
+
+.hero-section {
+  background: url("../assets/Untitled.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  height: 10vh;
+  align-items: center;
+  text-align: center;
+
+  color: #fff;
+  padding: 100px 20px;
+}
+
+.hero-header {
+  width: 600px;
+}
+
+.hero-header p {
+  text-align: left;
+  font-size: 18px;
+  padding-bottom: 10px;
+}
+
+.hero-header h3 {
+  text-align: left;
+  font-weight: 600;
+  font-size: 20px;
+  padding-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.hero-header h2 {
+  text-align: left;
+  font-weight: 600;
+  font-size: 24px;
+  padding-bottom: 10px;
+}
+
+.benefits-section {
+  padding: 50px 20px;
+}
+.job-list {
+  display: flex;
+  margin: 20px;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.job-list-section,
+.application-form-section {
+  padding: 50px 20px;
+}
+
+.job-list-section h2,
+.benefits-section h2,
+.application-form-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.job-item {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 10px 0;
+  width: 350px;
+  border-radius: 8px;
+}
+
+.job-item h3 {
+  padding-bottom: 10px;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.job-item p {
+  padding-bottom: 10px;
+  color: #666;
+}
+
+.apply-btn {
+  padding: 10px 20px;
+  background-color: #5f1d2b;
+  color: white;
+  border: none;
+  padding-bottom: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+}
+
+.benefits-container {
+  padding: 50px;
+  display: flex;
+  background-color: #f5f5f5;
+
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.benefit-item {
+  /* flex-basis: 30%; */
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0.3rem 0.3rem 0.3rem 0.3rem rgb(0 0 0 / 5%);
+
+  /* margin: 15px; */
+  max-width: 120px;
+  width: 100%;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.benefit-item h3 {
+  color: #333;
+}
+
+.application-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+  gap: 15px;
+}
+
+.application-form input {
+  padding: 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.submit-btn {
+  padding: 15px 30px;
+  background-color: #5f1d2b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.submit-btn:hover {
+  background-color: #5f1d2b;
+}
+
+@media (max-width: 720px) {
+    .benefit-item{
+        width: 100%;
+    }
+}
